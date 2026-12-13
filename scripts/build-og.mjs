@@ -56,8 +56,8 @@ const fonts = [
   { name: "Manrope", data: await font("Manrope:wght@700"), weight: 700, style: "normal" },
   { name: "Manrope", data: await font("Manrope:wght@600"), weight: 600, style: "normal" },
 ];
-const logo = await dataUri("public/brand/yandnow-white.webp", "image/png", (s) => s.png());
-const logoMeta = await sharp("public/brand/yandnow-white.webp").metadata();
+const logo = await dataUri("public/brand/yandnow-registered-white.webp", "image/png", (s) => s.png());
+const logoMeta = await sharp("public/brand/yandnow-registered-white.webp").metadata();
 const LOGO_H = 52;
 
 const h = (type, style, children) => ({ type, props: { style, children } });
