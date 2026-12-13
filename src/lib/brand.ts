@@ -213,6 +213,6 @@ export const clientLogos: ClientLogo[] = [
 export const LOGO_H = 128;
 
 export const wordmark = {
-  colour: { src: "/brand/yandnow.webp", w: 837, h: 184 },
-  white: { src: "/brand/yandnow-white.webp", w: 837, h: 184 },
+  colour: { src: "/brand/yandnow-registered.webp", w: 887, h: 184 },
+  white: { src: "/brand/yandnow-registered-white.webp", w: 887, h: 184 },
 };

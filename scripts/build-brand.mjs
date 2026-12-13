@@ -114,7 +114,7 @@ for (const file of fs.readdirSync(SRC_LOGOS).sort()) {
 /* ── YandNow wordmark ───────────────────────────────────── */
 const brand = await sharp("public/logo.png").ensureAlpha().trim({ threshold: 6 }).toBuffer();
 const bm = await sharp(brand).metadata();
-await sharp(brand).webp({ quality: 95, alphaQuality: 100 }).toFile(path.join(OUT_BRAND, "yandnow.webp"));
+await sharp(brand).webp({ quality: 95, alphaQuality: 100 }).toFile(path.join(OUT_BRAND, "yandnow-registered.webp"));
 
 // White silhouette: keep the source alpha, replace every colour with white.
 const alpha = await sharp(brand).extractChannel("alpha").toBuffer();
@@ -123,7 +123,7 @@ await sharp({
 })
   .joinChannel(alpha)
   .webp({ quality: 95, alphaQuality: 100 })
-  .toFile(path.join(OUT_BRAND, "yandnow-white.webp"));
+  .toFile(path.join(OUT_BRAND, "yandnow-registered-white.webp"));
 
 manifest.sort((a, b) => a.name.localeCompare(b.name));
 
@@ -139,8 +139,8 @@ export const clientLogos: ClientLogo[] = ${JSON.stringify(manifest, null, 2)};
 export const LOGO_H = ${CANVAS_H};
 
 export const wordmark = {
-  colour: { src: "/brand/yandnow.webp", w: ${bm.width}, h: ${bm.height} },
-  white: { src: "/brand/yandnow-white.webp", w: ${bm.width}, h: ${bm.height} },
+  colour: { src: "/brand/yandnow-registered.webp", w: ${bm.width}, h: ${bm.height} },
+  white: { src: "/brand/yandnow-registered-white.webp", w: ${bm.width}, h: ${bm.height} },
 };
 `,
 );
