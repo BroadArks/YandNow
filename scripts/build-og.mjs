@@ -26,7 +26,6 @@ const CYAN = "#27aae1";
 const CARDS = [
   ["home", "Skill development · India", ["Less theory.", "Real machinery."], "welding-sparks"],
   ["solutions", "Solutions", ["Six ways we", "build capability."], "electrical-safety"],
-  ["impact", "Impact archive", ["14 programmes.", "Hands-on training", "across all 6 verticals."], "defence-assembly"],
   ["about", "Who we are", ["Training is only as", "good as the work that", "happens after it."], "welding-shopfloor"],
   ["contact", "Contact", ["Tell us what", "the floor needs."], "cnc-operation"],
   ["blog", "Insights · Blog", ["Notes from", "the floor."], "welding-bay"],

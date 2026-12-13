@@ -5,7 +5,7 @@ import PageHero from "@/components/PageHero";
 import JsonLd from "@/components/JsonLd";
 import { absoluteUrl, orgRef, pageMetadata, solutionSeo } from "@/lib/seo";
 import Frame from "@/components/Frame";
-import { programmes, solutions, solutionBySlug } from "@/lib/site";
+import { ARCHIVE_URL, programmes, solutions, solutionBySlug } from "@/lib/site";
 import {
   MaskLines,
   Parallax,
@@ -285,7 +285,7 @@ export default async function SolutionPage({ params }: PageProps<"/solutions/[sl
 
             <Reveal delay={0.1}>
               <Link
-                href="/impact"
+                href={ARCHIVE_URL}
                 className="group mt-10 inline-flex items-center gap-2 text-[0.9375rem] font-medium text-ink"
               >
                 <span className="relative">

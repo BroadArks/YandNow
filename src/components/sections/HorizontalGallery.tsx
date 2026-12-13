@@ -5,6 +5,7 @@ import Link from "next/link";
 import { motion, useReducedMotion, useScroll, useSpring, useTransform } from "motion/react";
 import Frame from "@/components/Frame";
 import type { PhotoKey } from "@/lib/photos";
+import { ARCHIVE_URL } from "@/lib/site";
 import { MaskLines, Reveal } from "@/components/motion-primitives";
 
 const PLATES: { key: PhotoKey; caption: string; place: string }[] = [
@@ -91,7 +92,7 @@ export default function HorizontalGallery() {
                   Fourteen programmes, archived in full.
                 </p>
                 <Link
-                  href="/impact"
+                  href={ARCHIVE_URL}
                   className="group mt-7 inline-flex items-center gap-3 rounded-full bg-ink px-6 py-3.5 font-medium text-paper-warm transition-colors duration-300 hover:bg-indigo-brand"
                 >
                   Open the archive
@@ -131,7 +132,7 @@ export default function HorizontalGallery() {
         </div>
         <div className="shell pb-16">
           <Link
-            href="/impact"
+            href={ARCHIVE_URL}
             className="inline-flex items-center gap-3 rounded-full bg-ink px-6 py-3.5 font-medium text-paper-warm"
           >
             Open the archive

@@ -29,10 +29,12 @@ export const site = {
 export const telHref = (phone: string) =>
   `tel:+91${phone.replace(/\s/g, "").replace(/^0/, "")}`;
 
+/** The programme archive now lives on the Broadarks Foundation site. */
+export const ARCHIVE_URL = "https://broadarks.org/impact";
+
 export const nav = [
   { label: "Home", href: "/" },
   { label: "Solutions", href: "/solutions" },
-  { label: "Impact", href: "/impact" },
   { label: "About", href: "/about" },
   { label: "Blog", href: "/blog" },
 ] as const;
