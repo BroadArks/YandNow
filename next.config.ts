@@ -10,6 +10,10 @@ const nextConfig: NextConfig = {
     formats: ["image/webp"],
     deviceSizes: [420, 640, 828, 1080, 1280, 1600, 1920],
   },
+  // The impact archive moved to the Broadarks Foundation site.
+  async redirects() {
+    return [{ source: "/impact", destination: "https://broadarks.org/impact", permanent: true }];
+  },
   experimental: {
     optimizePackageImports: ["motion"],
   },

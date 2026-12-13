@@ -44,7 +44,7 @@ export function pageMetadata({
   title: string;
   description: string;
   path: string;
-  /** Path under /public, e.g. "/og/impact.jpg". */
+  /** Path under /public, e.g. "/og/about.jpg". */
   image: string;
   imageAlt?: string;
   /** Skip the "| Y&Now" template, for titles that already carry the brand. */
