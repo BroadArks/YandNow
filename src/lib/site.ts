@@ -43,7 +43,7 @@ export const nav = [
    Headline metrics
    ────────────────────────────────────────────────────────── */
 export const metrics = [
-  { value: 48000, suffix: "+", label: "People trained", note: "Across 6 programme verticals" },
+  { value: 25000, suffix: "+", label: "People trained", note: "Across 6 programme verticals" },
   { value: 210, suffix: "+", label: "Training centres", note: "Fixed, mobile and on-site" },
   { value: 86, suffix: "%", label: "Placement rate", note: "Within 90 days of certification" },
   { value: 19, suffix: "", label: "States covered", note: "From Meghalaya to Karnataka" },
@@ -423,7 +423,7 @@ export type Leader = {
 export const leadership: Leader[] = [
   {
     slug: "pankaj-dutta",
-    name: "Mr. Pankaj Dutta",
+    name: "Pankaj Dutta",
     role: "Co-founder",
     bio: "Sets what YandNow will and will not take on. Owns the partner relationships that turn a mandate into a funded programme, and holds the line on our core rules whenever a client requests a shortcut.",
     focus: ["Partnerships", "Programme strategy"],
@@ -431,7 +431,7 @@ export const leadership: Leader[] = [
   },
   {
     slug: "kaveri-dutta",
-    name: "Dr. Kaveri Dutta",
+    name: "Kaveri Dutta",
     role: "Co-founder",
     bio: "Runs everything between the signed scope and the certificate: training centres, mobile units, the trainer bench and the assessment calendar. Accountable for ensuring the numbers published on our Impact page match what the field actually returned.",
     focus: ["Delivery & operations", "Trainer capability"],

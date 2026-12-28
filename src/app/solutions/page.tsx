@@ -36,7 +36,7 @@ export default function SolutionsPage() {
         ]}
         meta={[
           { label: "Verticals", value: "06" },
-          { label: "People trained", value: "48,000+" },
+          { label: "People trained", value: "25,000+" },
           { label: "States covered", value: "19" },
         ]}
       />
